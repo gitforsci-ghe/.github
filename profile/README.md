@@ -18,14 +18,6 @@ By the end of the workshop, participants will be able to:
 
 This workshop sets the foundations for working with AI-assisted, agentic coding tools in research, where every change is versioned and reviewable.
 
-## Reuse
-
-All workshop material in this organization is openly licensed. You are welcome to reuse, adapt, and teach from it.
-
 ## Funding and support
 
-This workshop is supported by:
-
-- The [Swiss Reproducibility Network (SwissRN)](https://www.swissrn.org/contents/community/nodes/) local node work at ETH Zurich
-- The [Data Stewardship Network at ETH Zurich](https://library.ethz.ch/en/researching-and-publishing/data-management-and-policies/research-data-management/data-stewardship.html), funded by the [swissuniversities Open Science Programme](https://www.swissuniversities.ch/en/topics/open-science/open-science-programme)
-- The [Global Health Engineering group at ETH Zurich](https://ghe.ethz.ch/)
+**Funding and support:** [Swiss Reproducibility Network (SwissRN)](https://www.swissrn.org/contents/community/nodes/) local node at ETH Zurich & [Data Stewardship Network at ETH Zurich](https://library.ethz.ch/en/researching-and-publishing/data-management-and-policies/research-data-management/data-stewardship.html), funded by the [swissuniversities Open Science Programme](https://www.swissuniversities.ch/en/topics/open-science/open-science-programme) & [Global Health Engineering group at ETH Zurich](https://ghe.ethz.ch/)
