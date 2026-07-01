@@ -4,6 +4,8 @@ Version control with Git and GitHub is now part of everyday scientific work, yet
 
 All material is published as Open Educational Resources and is free for any group to reuse.
 
+**Sign up (for this and the companion workshop):** <https://forms.gle/Zf5fPsPJqUxEoLgKA>
+
 ## The workshop
 
 ### Git and GitHub for collaboration in scientific work
