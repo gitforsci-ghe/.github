@@ -8,6 +8,8 @@ All material is published as Open Educational Resources and is free for any grou
 
 ## The workshop
 
+Website: <https://gitforsci-ghe.github.io/website/>
+
 ### Git and GitHub for collaboration in scientific work
 
 A hands-on introduction to using Git and GitHub for collaboration in research, taught to PhD students and researchers. Participants work both through the RStudio interface and at the terminal. Everything runs on local installations, set up as pre-work before the workshop.
