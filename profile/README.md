@@ -8,7 +8,7 @@ All material is published as Open Educational Resources and is free for any grou
 
 ## The workshop
 
-Website: <https://gitforsci-ghe.github.io/website/>
+Website: <https://gitforsci-ghe.github.io/website/> 
 
 ### Git and GitHub for collaboration in scientific work
 
